@@ -1,0 +1,6 @@
+{
+  "name": "Cozy Desk",
+  "description": "Cozy Desk: Focus & Habit Companion with Unity Ads & Gemini Focus Coach",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

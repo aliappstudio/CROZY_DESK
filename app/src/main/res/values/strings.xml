@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Cozy Desk</string>
+    <string name="widget_focus_label">Cozy Focus &amp; Pet (4x2)</string>
+    <string name="widget_focus_description">Track your Cozy Coins, pet companion, pinned task, and start a focus session from your home screen.</string>
+    <string name="widget_habits_label">Cozy Daily Habits (4x2)</string>
+    <string name="widget_habits_description">Check off daily habits and track water intake right from your home screen.</string>
+    <string name="widget_mini_label">Cozy Mini Status (2x1)</string>
+    <string name="widget_mini_description">Compact Cozy Coins, focus minutes, and quick focus launch button.</string>
+</resources>
